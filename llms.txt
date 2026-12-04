@@ -16,6 +16,7 @@
 
 - [Build a Tokenizer in C](https://aelena74.gumroad.com/l/c-tokenizer): Builds OpenAI's tiktoken tokenizer from scratch in C over eight chapters; the testing findings are part of the text.
 - [Guide to XML-Structured Prompting](https://aelena74.gumroad.com/l/xsp): Prompting treated as a software engineering discipline.
+- [Prompt Engineering: guía práctica](https://aelena.com/prompt-eng/): Free practical guide in Spanish (CC BY 4.0), rewritten for 2026: what still works and what has expired, reasoning models, context engineering, agents and tools, evaluation. 52 example prompts, 6 runnable notebooks, a PDF edition and an agent skill. Source: https://github.com/aelena/prompt-eng
 
 ## Contact
 
