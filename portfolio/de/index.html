@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Antonio Elena · Portfolio</title>
-  <meta name="description" content="Ausgewählte Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: angewandte KI-Werkzeuge mit Tests und Evaluierungen, .NET- und Python-Bibliotheken auf NuGet und PyPI, zwei Bücher, Essays und die Beratungspraxis auf sig-intent.com.">
+  <title>Antonio Elena · Portfolio: KI, Bibliotheken, Bücher</title>
+  <meta name="description" content="Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: getestete KI-Werkzeuge, .NET- und Python-Bibliotheken, Bücher, Essays und Beratung.">
   <meta name="author" content="Antonio Elena">
   <link rel="canonical" href="https://aelena.com/portfolio/de/">
   <link rel="alternate" hreflang="en" href="https://aelena.com/portfolio/">
   <link rel="alternate" hreflang="es" href="https://aelena.com/portfolio/es/">
   <link rel="alternate" hreflang="de" href="https://aelena.com/portfolio/de/">
   <link rel="alternate" hreflang="x-default" href="https://aelena.com/portfolio/">
-  <meta property="og:title" content="Antonio Elena · Portfolio">
-  <meta property="og:description" content="Ausgewählte Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: angewandte KI-Werkzeuge mit Tests und Evaluierungen, .NET- und Python-Bibliotheken auf NuGet und PyPI, zwei Bücher, Essays und die Beratungspraxis auf sig-intent.com.">
+  <meta property="og:title" content="Antonio Elena · Portfolio: KI, Bibliotheken, Bücher">
+  <meta property="og:description" content="Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: getestete KI-Werkzeuge, .NET- und Python-Bibliotheken, Bücher, Essays und Beratung.">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://aelena.com/portfolio/de/">
   <meta property="og:site_name" content="Antonio Elena">
@@ -24,8 +24,8 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Antonio Elena — ai · architecture · cloud · software · writing">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Antonio Elena · Portfolio">
-  <meta name="twitter:description" content="Ausgewählte Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: angewandte KI-Werkzeuge mit Tests und Evaluierungen, .NET- und Python-Bibliotheken auf NuGet und PyPI, zwei Bücher, Essays und die Beratungspraxis auf sig-intent.com.">
+  <meta name="twitter:title" content="Antonio Elena · Portfolio: KI, Bibliotheken, Bücher">
+  <meta name="twitter:description" content="Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: getestete KI-Werkzeuge, .NET- und Python-Bibliotheken, Bücher, Essays und Beratung.">
   <meta name="twitter:image" content="https://aelena.com/og.png">
   <link rel="alternate" type="text/plain" href="https://aelena.com/llms.txt" title="llms.txt">
   <script type="application/ld+json">
@@ -33,12 +33,13 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "ProfilePage",
       "@id": "https://aelena.com/portfolio/de/#page",
       "url": "https://aelena.com/portfolio/de/",
-      "name": "Antonio Elena · Portfolio",
-      "description": "Ausgewählte Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: angewandte KI-Werkzeuge mit Tests und Evaluierungen, .NET- und Python-Bibliotheken auf NuGet und PyPI, zwei Bücher, Essays und die Beratungspraxis auf sig-intent.com.",
+      "name": "Antonio Elena · Portfolio: KI, Bibliotheken, Bücher",
+      "description": "Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: getestete KI-Werkzeuge, .NET- und Python-Bibliotheken, Bücher, Essays und Beratung.",
       "inLanguage": "de",
+      "dateModified": "2026-12-05",
       "isPartOf": {
         "@id": "https://aelena.com/#website"
       },
@@ -46,8 +47,48 @@
         "@id": "https://aelena.com/#person"
       },
       "mainEntity": {
+        "@id": "https://aelena.com/#person"
+      },
+      "hasPart": {
         "@id": "https://aelena.com/portfolio/de/#works"
+      },
+      "breadcrumb": {
+        "@id": "https://aelena.com/portfolio/de/#breadcrumb"
       }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aelena.com/#person",
+      "name": "Antonio Elena",
+      "url": "https://aelena.com",
+      "jobTitle": "Chief Technology Officer, software architect and author",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Madrid, Spain"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/aelena/",
+        "https://github.com/aelena",
+        "https://sig-intent.com"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://aelena.com/portfolio/de/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "aelena.com",
+          "item": "https://aelena.com"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Portfolio",
+          "item": "https://aelena.com/portfolio/de/"
+        }
+      ]
     },
     {
       "@type": "ItemList",
@@ -246,6 +287,20 @@
             "description": "Prompting treated as a software engineering discipline.",
             "bookFormat": "https://schema.org/EBook"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "Book",
+            "name": "Prompt Engineering: guía práctica",
+            "url": "https://aelena.com/prompt-eng/",
+            "author": {
+              "@id": "https://aelena.com/#person"
+            },
+            "description": "Free practical prompt engineering guide in Spanish (CC BY 4.0), with examples across domains and runnable notebooks.",
+            "bookFormat": "https://schema.org/EBook"
+          }
         }
       ]
     }
@@ -350,7 +405,7 @@
   <h2><span lang="de">Vom Entwickler über die Design Authority zum CTO</span></h2>
   <div class="exp">
     <article class="job">
-      <time>2025 · 2026</time>
+      <time datetime="2025">2025 · 2026</time>
       <div>
         <h3>Chief Technology Officer</h3>
         <div class="org">BeAI Energy, Madrid</div>
@@ -360,7 +415,7 @@
       </div>
     </article>
     <article class="job">
-      <time>2025</time>
+      <time datetime="2025">2025</time>
       <div>
         <h3>Development Manager</h3>
         <div class="org">JTI, Madrid</div>
@@ -370,7 +425,7 @@
       </div>
     </article>
     <article class="job">
-      <time>2023 · 2025</time>
+      <time datetime="2023">2023 · 2025</time>
       <div>
         <h3>Global Head of Architecture &amp; Technology</h3>
         <div class="org">SGS</div>
@@ -380,7 +435,7 @@
       </div>
     </article>
     <article class="job">
-      <time>2019 · 2023</time>
+      <time datetime="2019">2019 · 2023</time>
       <div>
         <h3>Head of Software Architecture</h3>
         <div class="org">SGS</div>
@@ -390,7 +445,7 @@
       </div>
     </article>
     <article class="job">
-      <time>2015 · 2019</time>
+      <time datetime="2015">2015 · 2019</time>
       <div>
         <h3>Solutions Architect, then Senior Solutions Architect</h3>
         <div class="org">UST Global, Madrid</div>
@@ -541,7 +596,7 @@
 
 <section id="writing">
   <div class="eyebrow"><span lang="de">Bücher und Essays</span></div>
-  <h2><span lang="de">Schreiben ist, wie Entscheidungen geprüft werden</span></h2>
+  <h2><span lang="de">Bücher und Essays: Schreiben ist, wie Entscheidungen geprüft werden</span></h2>
   <div class="books">
     <article class="book">
       <h3><a href="https://aelena74.gumroad.com/l/c-tokenizer" target="_blank" rel="noopener">Build a Tokenizer in C</a></h3>
@@ -570,10 +625,10 @@
     <div>
       <div class="eyebrow"><span lang="de">SIGINTENT-Essays · Technologieentscheidungen</span></div>
       <ul class="essays">
-        <li><a href="https://sig-intent.com/writing/" target="_blank" rel="noopener">AI is an architecture problem, not just a model problem</a></li>
-        <li><a href="https://sig-intent.com/writing/" target="_blank" rel="noopener">M-shaped engineering</a></li>
-        <li><a href="https://sig-intent.com/writing/" target="_blank" rel="noopener">The evolution of the software architect</a></li>
-        <li><a href="https://sig-intent.com/writing/" target="_blank" rel="noopener">MD, JSON, HTML or XML: pick the format for the next reader</a></li>
+        <li><a href="https://sig-intent.com/writing/ai-is-an-architecture-problem/" target="_blank" rel="noopener">AI is an architecture problem, not just a model problem</a></li>
+        <li><a href="https://sig-intent.com/writing/m-shaped-engineering/" target="_blank" rel="noopener">M-shaped engineering</a></li>
+        <li><a href="https://sig-intent.com/writing/evolution-of-the-software-architect/" target="_blank" rel="noopener">The evolution of the software architect</a></li>
+        <li><a href="https://sig-intent.com/writing/pick-the-format-for-the-next-reader/" target="_blank" rel="noopener">MD, JSON, HTML or XML: pick the format for the next reader</a></li>
       </ul>
       <p class="muted" style="font-size:.92rem">
         
@@ -601,7 +656,7 @@
 
 <section id="background">
   <div class="eyebrow"><span lang="de">Hintergrund und Methode</span></div>
-  <h2><span lang="de">Ein polymathischer Weg, mit Absicht</span></h2>
+  <h2><span lang="de">Werdegang: ein polymathischer Weg, mit Absicht</span></h2>
   
   
   <p lang="de">Ein Abschluss in Anglistik und sechs Jahre als technischer Übersetzer gingen der ersten Zeile Produktionscode im Jahr 2001 voraus. Seitdem: Entwickler, Architekt, Leiter einer globalen Architekturfunktion, CTO, mit Umwegen über einen Master in Data Engineering, ein INSEAD-Programm zu Unternehmensstrategie und einen Digital MBA für Technologieführungskräfte. Daneben Philosophie, Musik, Fotografie und Sprachen. Das Muster ist keine Breite um ihrer selbst willen. Es ist, was die Branche heute ein M-förmiges Profil nennt: tief in Architektur und KI, und fähig, sich zwischen Produkt, Strategie und Organisationsdesign zu bewegen, ohne den Faden zu verlieren.</p>
@@ -637,7 +692,7 @@
 
 <section id="sites">
   <div class="eyebrow"><span lang="de">Zwei Seiten</span></div>
-  <h2><span lang="de">Wo es weitergeht, und wo ein Gespräch beginnt</span></h2>
+  <h2><span lang="de">Websites und Kontakt: wo es weitergeht und ein Gespräch beginnt</span></h2>
   <div class="sites">
     <div class="site">
       <h3>aelena.com</h3>

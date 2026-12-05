@@ -27,8 +27,8 @@ VOID = {"meta", "link", "br", "img", "hr", "input", "source", "wbr"}
 
 TEXT = {
     "en": {
-        "title": "Antonio Elena · Portfolio",
-        "description": "Selected work of Antonio Elena, CTO and software architect in Madrid: applied AI tools with tests and evaluations, .NET and Python libraries on NuGet and PyPI, two books, essays, and the advisory practice at sig-intent.com.",
+        "title": "Antonio Elena · Portfolio: AI tools, libraries, books",
+        "description": "Work by Antonio Elena, CTO and software architect in Madrid: tested AI tools, .NET and Python libraries, books, essays and advisory at sig-intent.com.",
         "back": "aelena.com",
         "langs": "language",
         "theme_dark": "> dark",
@@ -37,8 +37,8 @@ TEXT = {
         "path": "/portfolio/",
     },
     "es": {
-        "title": "Antonio Elena · Portfolio",
-        "description": "Trabajo seleccionado de Antonio Elena, CTO y arquitecto de software en Madrid: herramientas de IA aplicada con tests y evaluaciones, librerías .NET y Python en NuGet y PyPI, dos libros, ensayos y la práctica de asesoría en sig-intent.com.",
+        "title": "Antonio Elena · Portfolio: IA, librerías y libros",
+        "description": "Trabajo de Antonio Elena, CTO y arquitecto de software en Madrid: herramientas de IA con tests, librerías .NET y Python, libros, ensayos y asesoría.",
         "back": "aelena.com",
         "langs": "idioma",
         "theme_dark": "> oscuro",
@@ -47,8 +47,8 @@ TEXT = {
         "path": "/portfolio/es/",
     },
     "de": {
-        "title": "Antonio Elena · Portfolio",
-        "description": "Ausgewählte Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: angewandte KI-Werkzeuge mit Tests und Evaluierungen, .NET- und Python-Bibliotheken auf NuGet und PyPI, zwei Bücher, Essays und die Beratungspraxis auf sig-intent.com.",
+        "title": "Antonio Elena · Portfolio: KI, Bibliotheken, Bücher",
+        "description": "Arbeiten von Antonio Elena, CTO und Softwarearchitekt in Madrid: getestete KI-Werkzeuge, .NET- und Python-Bibliotheken, Bücher, Essays und Beratung.",
         "back": "aelena.com",
         "langs": "Sprache",
         "theme_dark": "> dunkel",
@@ -73,7 +73,11 @@ WORKS = [
     ("SoftwareSourceCode", "XSP Editor", "https://github.com/aelena/xsp-editor", "TypeScript", "Editor for XML-Structured Prompts, companion to the book."),
     ("Book", "Build a Tokenizer in C", "https://aelena74.gumroad.com/l/c-tokenizer", None, "Builds OpenAI's tiktoken tokenizer from scratch in C over eight chapters."),
     ("Book", "Guide to XML-Structured Prompting", "https://aelena74.gumroad.com/l/xsp", None, "Prompting treated as a software engineering discipline."),
+    ("Book", "Prompt Engineering: guía práctica", "https://aelena.com/prompt-eng/", None, "Free practical prompt engineering guide in Spanish (CC BY 4.0), with examples across domains and runnable notebooks."),
 ]
+
+# Bump when the portfolio content changes: it becomes the pages' dateModified.
+DATE_MODIFIED = "2026-12-05"
 
 
 class LangFilter(HTMLParser):
@@ -146,15 +150,41 @@ def jsonld(lang: str) -> str:
     t = TEXT[lang]
     graph = [
         {
-            "@type": "WebPage",
+            # A profile page: its main entity is the person, the works hang off it.
+            "@type": "ProfilePage",
             "@id": f"{SITE}{t['path']}#page",
             "url": f"{SITE}{t['path']}",
             "name": t["title"],
             "description": t["description"],
             "inLanguage": lang,
+            "dateModified": DATE_MODIFIED,
             "isPartOf": {"@id": f"{SITE}/#website"},
             "about": {"@id": f"{SITE}/#person"},
-            "mainEntity": {"@id": f"{SITE}{t['path']}#works"},
+            "mainEntity": {"@id": f"{SITE}/#person"},
+            "hasPart": {"@id": f"{SITE}{t['path']}#works"},
+            "breadcrumb": {"@id": f"{SITE}{t['path']}#breadcrumb"},
+        },
+        {
+            # Same @id as the hub's Person node, so the two pages describe one entity.
+            "@type": "Person",
+            "@id": f"{SITE}/#person",
+            "name": "Antonio Elena",
+            "url": SITE,
+            "jobTitle": "Chief Technology Officer, software architect and author",
+            "homeLocation": {"@type": "Place", "name": "Madrid, Spain"},
+            "sameAs": [
+                "https://www.linkedin.com/in/aelena/",
+                "https://github.com/aelena",
+                "https://sig-intent.com",
+            ],
+        },
+        {
+            "@type": "BreadcrumbList",
+            "@id": f"{SITE}{t['path']}#breadcrumb",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "aelena.com", "item": SITE},
+                {"@type": "ListItem", "position": 2, "name": "Portfolio", "item": f"{SITE}{t['path']}"},
+            ],
         },
         {
             "@type": "ItemList",
