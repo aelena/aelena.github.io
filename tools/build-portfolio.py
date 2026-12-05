@@ -234,6 +234,8 @@ def page(lang: str, main_html: str, rail_html: str) -> str:
       }} catch (e) {{}}
     }})();
   </script>
+  <script data-goatcounter="https://aelena.goatcounter.com/count"
+          async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body class="portfolio">
   <header class="pf-top">
