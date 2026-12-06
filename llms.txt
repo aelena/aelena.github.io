@@ -5,6 +5,7 @@
 ## Sites
 
 - [Portfolio](https://aelena.com/portfolio/): CV and selected work in applied AI and software engineering, with tests and evaluation results per project. Also in [Spanish](https://aelena.com/portfolio/es/) and [German](https://aelena.com/portfolio/de/).
+- [Claude Code skills](https://aelena.com/claude-skills/): Nine open-source skills for Claude Code (SEO and GEO audit, VBA to functional C#, BPMN to specs, README badges, llms.txt, a project quality bar, session memory, break reminders, haiku commits), each with an example, plus a picker that writes the install command for a subset. Also in [Spanish](https://aelena.com/claude-skills/es/). Source: https://github.com/aelena/claude-skills
 
 - [sig-intent.com](https://sig-intent.com): Advisory practice: fractional CTO, architecture review, AI strategy sprint, advisory retainer. Essays on technology decisions at /writing/.
 - [sig-intent.com/llms.txt](https://sig-intent.com/llms.txt): Machine-readable index of the advisory site and every essay.
